@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# Virtual environment folders (different names)
+env/
+.venv/
+
+# Model files (large)
+models/*.gguf
+models/*.bin
+models/*.pth
+models/*.safetensors
+
+# Data files
+data/*.csv
+data/*.pdf
+data/*.json
+data/*.txt
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Environment Variables
+.env
+ECHO is on.
